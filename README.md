@@ -64,6 +64,8 @@ Hi! I'm **Laiba**, a mobile software engineer from Pakistan 🇵🇰 specializin
 
 ### 💼 [Freelancer Business OS](https://github.com/laibanurr/freelancer_business_os)
 *The All-in-One Operations & Billing Suite for Solo Enterprises*
+[![SIRRAH Live](https://img.shields.io/badge/Live_Store-sirrah.pk-000000?style=flat&logo=flutter&logoColor=white)](https://sirrah.pk)
+[![SIRRAH Repo](https://img.shields.io/badge/Repo-SIRRAH-181717?style=flat&logo=github&logoColor=white)](https://github.com/laibanurr/sirrah)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Unit_Tests-6_Passing-10B981?style=flat-square&logo=flutter&logoColor=white" />
