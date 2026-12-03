@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Laiba Nur
+# ⚡ Laiba Faqir
 
 <!-- 🪄 ANIMATED TYPING TEXT -->
 <a href="https://git.io/typing-svg">
