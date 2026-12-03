@@ -19,7 +19,14 @@
   <a href="https://github.com/laibanurr/freelancer_business_os">
     <img src="https://img.shields.io/badge/Featured_OS-Freelancer_OS-4F46E5?style=flat-square&logo=flutter&logoColor=white" />
   </a>
+  <a href="https://sirrah.pk">
+    <img src="https://img.shields.io/badge/Live_Store-sirrah.pk-000000?style=flat-square&logo=flutter&logoColor=white" />
+  </a>
+  <a href="https://github.com/laibanurr/sirrah">
+    <img src="https://img.shields.io/badge/Repo-SIRRAH-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
 </p>
+
 
 </div>
 
@@ -58,17 +65,30 @@ Hi! I'm **Laiba**, a mobile software engineer from Pakistan 🇵🇰 specializin
 
 ---
 
-### 🌟 Featured Flagship Project
+### 🌟 Featured Flagship Projects
 
 <div align="center">
 
+### 🖤 [SIRRAH — Curated 1-of-1 Archive](https://github.com/laibanurr/sirrah)
+*Full-Stack Responsive Flutter Web & Android E-Commerce Storefront — [Live at sirrah.pk](https://sirrah.pk)*
+
+<p align="center">
+  <a href="https://sirrah.pk"><img src="https://img.shields.io/badge/Live_Site-sirrah.pk-000000?style=flat-square" /></a>
+  <img src="https://img.shields.io/badge/Unit_%26_Widget_Tests-9_Passing-10B981?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/State_Management-Riverpod-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Backend-Firestore_%2B_Cloudinary-FFA000?style=flat-square&logo=firebase&logoColor=white" />
+</p>
+
+<br/>
+
 ### 💼 [Freelancer Business OS](https://github.com/laibanurr/freelancer_business_os)
 *The All-in-One Operations & Billing Suite for Solo Enterprises*
-[![SIRRAH Live](https://img.shields.io/badge/Live_Store-sirrah.pk-000000?style=flat&logo=flutter&logoColor=white)](https://sirrah.pk)
-[![SIRRAH Repo](https://img.shields.io/badge/Repo-SIRRAH-181717?style=flat&logo=github&logoColor=white)](https://github.com/laibanurr/sirrah)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Unit_Tests-6_Passing-10B981?style=flat-square&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/State_Management-Riverpod-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/Database-Cloud_Firestore-FFA000?style=flat-square&logo=firebase&logoColor=white" />
-  <img src="h
+  <img src="https://img.shields.io/badge/AI-Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+</p>
+
+</div>
